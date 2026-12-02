@@ -137,8 +137,10 @@ I’m **Gagan**, a Computer Science & Engineering undergraduate at **Lovely Prof
 ## `06` · GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Gaganjod&show_icons=true&theme=tokyonight&hide_border=true&bg_color=060913&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" alt="Gagan's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gaganjod&layout=compact&theme=tokyonight&hide_border=true&bg_color=060913&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gaganjod&theme=tokyonight" alt="Gagan's GitHub Profile Details" width="100%" />
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gaganjod&theme=tokyonight" alt="Gagan's GitHub Stats" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gaganjod&theme=tokyonight" alt="Top Languages" height="175" />
   <br />
   <img src="https://streak-stats.demolab.com?user=Gaganjod&theme=tokyonight&hide_border=true&background=060913&stroke=1E293B&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
