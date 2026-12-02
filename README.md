@@ -1,0 +1,144 @@
+<div align="center">
+  <img src="./assets/hero-banner.svg" alt="Gagan — Full-Stack Engineer & Cloud/DevOps Architect" width="100%" />
+
+  <br />
+  <br />
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Full-Stack+Web+Apps+with+Next.js+15+%26+TypeScript;Automating+Cloud+Infra+with+Docker%2C+AWS+%26+Terraform;Solving+200%2B+DSA+Problems+%7C+5%E2%98%85+C%2B%2B+on+HackerRank" alt="Typing SVG" />
+  </a>
+
+  <br />
+
+  <a href="https://www.linkedin.com/in/gagan">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:gaganchaudhary.s2005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/Gaganjod">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="tel:+918979228704">
+    <img src="https://img.shields.io/badge/Phone-%2B91%208979228704-0F172A?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="Phone" />
+  </a>
+</div>
+
+<br />
+
+---
+
+## `01` · About Me
+
+I’m **Gagan**, a Computer Science & Engineering undergraduate at **Lovely Professional University** (B.Tech CSE, Aug 2023 – Present) who bridges **clean UI/UX craft**, **scalable full-stack engineering**, and **automated DevOps infrastructure**.
+
+- **Web & Product Engineering** — Crafting responsive, interactive interfaces with `React.js`, `Next.js 15`, `Tailwind CSS`, and `Three.js` backed by `Node.js`, `Express.js`, `MongoDB`, and `MySQL`.
+- **Cloud & Infrastructure** — Containerizing and shipping production workloads with `Docker`, `AWS EC2`, `Nginx`, `Terraform`, `Ansible`, `GitHub Actions`, and `Nagios`.
+- **Systems & Problem Solving** — Strong algorithmic foundation in `C++` (`5★ HackerRank`) with `200+` DSA problems solved across LeetCode and HackerRank.
+
+---
+
+## `02` · Experience
+
+### **Software Engineering Intern** · Vyloo Technologies Pvt. Ltd
+> `Jun 2025 – Jul 2025` · `C++` · `JavaScript` · `MySQL` · `REST APIs` · `Git`
+
+- Engineered **real-time development modules** as part of the core software engineering team while maintaining clean, maintainable code standards.
+- Contributed directly to **backend logic, debugging, and performance optimization** across assigned production modules.
+- Delivered sprint tasks reliably under tight deadlines, strengthening proficiency in **C++, API design, and Git workflows**.
+
+---
+
+## `03` · Featured Engineering
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/project-medical-portal.svg" alt="Medical Emergency Portal" width="100%" />
+      <br /><br />
+      <ul>
+        <li><strong>Healthcare Dispatch Architecture:</strong> Built full-stack platform with <code>Next.js 15</code>, <code>TypeScript</code>, and <code>MongoDB</code>, secured via <code>JWT</code> and <code>bcrypt</code>.</li>
+        <li><strong>Geospatial Emergency Routing:</strong> Integrated <code>Google Places API</code> to locate hospitals within a <strong>5 km radius</strong> for rapid ambulance dispatch.</li>
+        <li><strong>Core Clinical Services:</strong> Engineered appointment scheduling, digital medical records, and automated medication reminders.</li>
+        <li><strong>Production DevOps:</strong> Containerized with <code>Docker</code> &amp; <code>Nginx</code> on <code>AWS EC2</code>, automated via <code>Terraform</code>, <code>Ansible</code>, <code>GitHub Actions</code> &amp; <code>Nagios</code>.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/project-portfolio.svg" alt="Developer Portfolio Website" width="100%" />
+      <br /><br />
+      <ul>
+        <li><strong>Interactive Frontend Craft:</strong> Designed a fully responsive personal portfolio using <code>React.js</code>, <code>HTML5</code>, <code>CSS3</code>, and <code>ES6+</code>.</li>
+        <li><strong>Component Performance:</strong> Built modular, reusable React components with smooth navigation and clean state management.</li>
+        <li><strong>Full-Stack Persistence:</strong> Implemented <code>Node.js</code> + <code>Express.js</code> RESTful APIs connected to <code>MongoDB</code> for dynamic contact submissions.</li>
+        <li><strong>Design Focus:</strong> Structured visual hierarchy showcasing projects, technical skills, and interactive user flows.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## `04` · Technical Arsenal
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,c,js,ts,react,nextjs,redux,tailwind,threejs,bootstrap,html,css&perline=12" alt="Languages & Frontend Stack" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,docker,aws,terraform,ansible,nginx,githubactions,git,github&perline=12" alt="Backend, Cloud & DevOps Stack" />
+</div>
+
+<br />
+
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | `C++` · `JavaScript (ES6+)` · `TypeScript` · `C` · `SQL` · `HTML5` · `CSS3` |
+| **Frontend & 3D Web** | `React.js` · `Next.js 15` · `Redux` · `Tailwind CSS` · `Three.js` · `Bootstrap` |
+| **Backend & Real-Time** | `Node.js` · `Express.js` · `REST APIs` · `Socket.io` · `JWT` · `bcrypt` |
+| **Databases** | `MongoDB` · `Mongoose` · `MySQL` |
+| **Cloud & DevOps** | `AWS EC2` · `Docker` · `Docker Compose` · `Terraform` · `Ansible` · `GitHub Actions CI/CD` · `Nginx` · `Nagios` |
+
+---
+
+## `05` · Achievements, Certifications & Education
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏆 Competitive Programming</h3>
+      <ul>
+        <li><strong>5★ in C++ on HackerRank</strong> &amp; Top Badges on LeetCode <sub>(Apr 2026)</sub></li>
+        <li><strong>200+ DSA Problems Solved</strong> across LeetCode &amp; HackerRank <sub>(Mar 2026)</sub></li>
+      </ul>
+      <h3>🎓 Education</h3>
+      <ul>
+        <li><strong>Lovely Professional University</strong>, Punjab<br/><sub>B.Tech in Computer Science &amp; Engineering · CGPA: 6.89 · Aug 2023 – Present</sub></li>
+        <li><strong>St. Paul’s Sr. Secondary School</strong>, Mathura<br/><sub>Intermediate (72.80%, 2021–2022) · Matriculation (79.00%, 2019–2020)</sub></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📜 Verified Certifications</h3>
+      <ul>
+        <li><strong>Oracle Data Platform 2025 Certified Foundations Associate</strong> <sub>(Jul 2026)</sub></li>
+        <li><strong>Ciphers School</strong> — C++ &amp; Data Structures and Algorithms <sub>(Jul 2025)</sub></li>
+        <li><strong>NPTEL</strong> — Cloud Computing <sub>(Apr 2025)</sub></li>
+        <li><strong>FreeCodeCamp</strong> — Responsive Web Design <sub>(Oct 2023)</sub></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## `06` · GitHub Analytics
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Gaganjod&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090D16&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" alt="Gagan's GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gaganjod&layout=compact&theme=tokyonight&hide_border=true&bg_color=090D16&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=Gaganjod&theme=tokyonight&hide_border=true&background=090D16&stroke=1E293B&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer-banner.svg" alt="Contact Gagan" width="100%" />
+</div>

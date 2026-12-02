@@ -1,0 +1,18 @@
+<svg width="1200" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footBg" x1="0" y1="0" x2="1200" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="footLine" x1="120" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="1197" height="117" rx="16" fill="url(#footBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="120" y="2" width="960" height="2" fill="url(#footLine)"/>
+  <text x="600" y="52" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700">Let’s build something fast, resilient, and memorable.</text>
+  <text x="600" y="80" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5">gaganchaudhary.s2005@gmail.com  ·  linkedin.com/in/gagan  ·  github.com/Gaganjod</text>
+</svg>
