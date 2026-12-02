@@ -22,13 +22,16 @@
   <a href="tel:+918979228704">
     <img src="https://img.shields.io/badge/Phone-%2B91%208979228704-0F172A?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="Phone" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=Gaganjod&color=38BDF8&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
 <br />
 
----
+<div align="center">
+  <img src="./assets/divider-glow.svg" alt="" width="100%" />
+</div>
 
-## `01` · About Me
+## `01` · About Me & 3D System Architecture
 
 I’m **Gagan**, a Computer Science & Engineering undergraduate at **Lovely Professional University** (B.Tech CSE, Aug 2023 – Present) combining **interactive 3D & UI/UX craft**, **scalable full-stack engineering**, and **automated DevOps infrastructure**.
 
@@ -42,18 +45,57 @@ I’m **Gagan**, a Computer Science & Engineering undergraduate at **Lovely Prof
   <img src="./assets/architecture-3d.svg" alt="3D System Architecture — Client to Cloud" width="100%" />
 </div>
 
----
+<br />
 
-## `02` · Experience
+<div align="center">
+  <img src="./assets/divider-glow.svg" alt="" width="100%" />
+</div>
 
-### **Software Engineering Intern** · Vyloo Technologies Pvt. Ltd
-> `Jun 2025 – Jul 2025` · `C++` · `JavaScript` · `MySQL` · `REST APIs` · `Git`
+## `02` · Experience, Problem Solving & Credentials
 
-- Engineered **real-time development modules** as part of the core software engineering team while maintaining clean, maintainable code standards.
-- Contributed directly to **backend logic, debugging, and performance optimization** across assigned production modules.
-- Delivered sprint tasks reliably under tight deadlines, strengthening proficiency in **C++, API design, and Git workflows**.
+<div align="center">
+  <img src="./assets/experience-bento-3d.svg" alt="3D Bento — Vyloo Technologies Internship, DSA Achievements, and Verified Certifications" width="100%" />
+</div>
 
----
+<br />
+
+<details>
+  <summary><strong>View Full Experience, Certifications &amp; Education Breakdown</strong></summary>
+  <br />
+
+  ### Software Engineering Intern · Vyloo Technologies Pvt. Ltd (`Jun 2025 – Jul 2025`)
+  - Engineered **real-time development modules** as part of the core software engineering team while maintaining clean coding standards.
+  - Contributed to **backend logic, debugging, and performance optimization** across assigned modules using `C++`, `JavaScript`, `MySQL`, `REST APIs`, and `Git`.
+
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <h4>🏆 Competitive Programming &amp; Education</h4>
+        <ul>
+          <li><strong>5★ in C++ on HackerRank</strong> &amp; Top Badges on LeetCode <sub>(Apr 2026)</sub></li>
+          <li><strong>200+ DSA Problems Solved</strong> across LeetCode &amp; HackerRank <sub>(Mar 2026)</sub></li>
+          <li><strong>Lovely Professional University</strong> — B.Tech CSE <sub>(CGPA: 6.89 · Aug 2023 – Present)</sub></li>
+          <li><strong>St. Paul’s Sr. Secondary School</strong> — 12th <sub>(72.80%)</sub> &amp; 10th <sub>(79.00%)</sub></li>
+        </ul>
+      </td>
+      <td width="50%" valign="top">
+        <h4>📜 Verified Certifications</h4>
+        <ul>
+          <li><strong>Oracle Data Platform 2025 Certified Foundations Associate</strong> <sub>(Jul 2026)</sub></li>
+          <li><strong>Ciphers School</strong> — C++ &amp; Data Structures and Algorithms <sub>(Jul 2025)</sub></li>
+          <li><strong>NPTEL</strong> — Cloud Computing <sub>(Apr 2025)</sub></li>
+          <li><strong>FreeCodeCamp</strong> — Responsive Web Design <sub>(Oct 2023)</sub></li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+</details>
+
+<br />
+
+<div align="center">
+  <img src="./assets/divider-glow.svg" alt="" width="100%" />
+</div>
 
 ## `03` · Featured Engineering
 
@@ -82,7 +124,9 @@ I’m **Gagan**, a Computer Science & Engineering undergraduate at **Lovely Prof
   </tr>
 </table>
 
----
+<div align="center">
+  <img src="./assets/divider-glow.svg" alt="" width="100%" />
+</div>
 
 ## `04` · Technical Arsenal
 
@@ -102,39 +146,11 @@ I’m **Gagan**, a Computer Science & Engineering undergraduate at **Lovely Prof
 | **Databases** | `MongoDB` · `Mongoose` · `MySQL` |
 | **Cloud & DevOps** | `AWS EC2` · `Docker` · `Docker Compose` · `Terraform` · `Ansible` · `GitHub Actions CI/CD` · `Nginx` · `Nagios` |
 
----
+<div align="center">
+  <img src="./assets/divider-glow.svg" alt="" width="100%" />
+</div>
 
-## `05` · Achievements, Certifications & Education
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏆 Competitive Programming</h3>
-      <ul>
-        <li><strong>5★ in C++ on HackerRank</strong> &amp; Top Badges on LeetCode <sub>(Apr 2026)</sub></li>
-        <li><strong>200+ DSA Problems Solved</strong> across LeetCode &amp; HackerRank <sub>(Mar 2026)</sub></li>
-      </ul>
-      <h3>🎓 Education</h3>
-      <ul>
-        <li><strong>Lovely Professional University</strong>, Punjab<br/><sub>B.Tech in Computer Science &amp; Engineering · CGPA: 6.89 · Aug 2023 – Present</sub></li>
-        <li><strong>St. Paul’s Sr. Secondary School</strong>, Mathura<br/><sub>Intermediate (72.80%, 2021–2022) · Matriculation (79.00%, 2019–2020)</sub></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📜 Verified Certifications</h3>
-      <ul>
-        <li><strong>Oracle Data Platform 2025 Certified Foundations Associate</strong> <sub>(Jul 2026)</sub></li>
-        <li><strong>Ciphers School</strong> — C++ &amp; Data Structures and Algorithms <sub>(Jul 2025)</sub></li>
-        <li><strong>NPTEL</strong> — Cloud Computing <sub>(Apr 2025)</sub></li>
-        <li><strong>FreeCodeCamp</strong> — Responsive Web Design <sub>(Oct 2023)</sub></li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-## `06` · GitHub Analytics
+## `05` · GitHub Analytics
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gaganjod&theme=tokyonight" alt="Gagan's GitHub Profile Details" width="100%" />
