@@ -1,0 +1,118 @@
+<svg width="1200" height="250" viewBox="0 0 1200 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="1200" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A14"/>
+      <stop offset="50%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#060A14"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="120" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="35%" stop-color="#818CF8"/>
+      <stop offset="70%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="isoTopCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="isoTopIndigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="isoTopEmerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="isoTopAmber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .blink { animation: blinkAnim 2.2s ease-in-out infinite; }
+    @keyframes blinkAnim {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <!-- Container -->
+  <rect x="2" y="2" width="1196" height="246" rx="18" fill="url(#archBg)" stroke="#1E293B" stroke-width="1.8"/>
+
+  <!-- Header -->
+  <text x="36" y="38" fill="#94A3B8" font-family="monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">3D SYSTEM ARCHITECTURE  ·  END-TO-END PRODUCTION STACK</text>
+  <text x="1164" y="38" text-anchor="end" fill="#38BDF8" font-family="monospace" font-size="11.5" font-weight="700">CLIENT → API → DATA → INFRA</text>
+
+  <!-- Connecting Glow Beam -->
+  <line x1="170" y1="106" x2="1030" y2="106" stroke="url(#beamGrad)" stroke-width="2" stroke-dasharray="6 6" stroke-opacity="0.65"/>
+
+  <!-- Node 1: Frontend & 3D -->
+  <g transform="translate(36, 62)">
+    <rect x="5" y="6" width="256" height="156" rx="14" fill="#020617" fill-opacity="0.85"/>
+    <rect x="0" y="0" width="256" height="156" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.3"/>
+    <!-- 3D Isometric Icon -->
+    <g transform="translate(188, 16)">
+      <polygon points="22,0 44,12 22,24 0,12" fill="url(#isoTopCyan)" stroke="#BAE6FD" stroke-width="0.9"/>
+      <polygon points="0,12 22,24 22,46 0,34" fill="#0C4A6E" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="0.9"/>
+      <polygon points="22,24 44,12 44,34 22,46" fill="#082F49" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="0.9"/>
+    </g>
+    <text x="18" y="30" fill="#38BDF8" font-family="monospace" font-size="10.5" font-weight="700">LAYER 01</text>
+    <text x="18" y="54" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="800">3D &amp; Frontend UI</text>
+    <text x="18" y="86" fill="#CBD5E1" font-family="monospace" font-size="11.5">Next.js 15 · React.js</text>
+    <text x="18" y="106" fill="#CBD5E1" font-family="monospace" font-size="11.5">Three.js · Tailwind CSS</text>
+    <text x="18" y="126" fill="#94A3B8" font-family="monospace" font-size="11.5">Redux · TypeScript · ES6+</text>
+    <circle class="blink" cx="236" cy="138" r="3.5" fill="#38BDF8"/>
+  </g>
+
+  <!-- Node 2: API & Auth -->
+  <g transform="translate(326, 62)">
+    <rect x="5" y="6" width="256" height="156" rx="14" fill="#020617" fill-opacity="0.85"/>
+    <rect x="0" y="0" width="256" height="156" rx="14" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.3"/>
+    <g transform="translate(188, 16)">
+      <polygon points="22,0 44,12 22,24 0,12" fill="url(#isoTopIndigo)" stroke="#C7D2FE" stroke-width="0.9"/>
+      <polygon points="0,12 22,24 22,46 0,34" fill="#312E81" stroke="#818CF8" stroke-opacity="0.5" stroke-width="0.9"/>
+      <polygon points="22,24 44,12 44,34 22,46" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.5" stroke-width="0.9"/>
+    </g>
+    <text x="18" y="30" fill="#818CF8" font-family="monospace" font-size="10.5" font-weight="700">LAYER 02</text>
+    <text x="18" y="54" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="800">API &amp; Core Logic</text>
+    <text x="18" y="86" fill="#CBD5E1" font-family="monospace" font-size="11.5">Node.js · Express.js</text>
+    <text x="18" y="106" fill="#CBD5E1" font-family="monospace" font-size="11.5">REST APIs · JWT · bcrypt</text>
+    <text x="18" y="126" fill="#94A3B8" font-family="monospace" font-size="11.5">Google Places · C++</text>
+    <circle class="blink" cx="236" cy="138" r="3.5" fill="#818CF8"/>
+  </g>
+
+  <!-- Node 3: Data & Realtime -->
+  <g transform="translate(616, 62)">
+    <rect x="5" y="6" width="256" height="156" rx="14" fill="#020617" fill-opacity="0.85"/>
+    <rect x="0" y="0" width="256" height="156" rx="14" fill="#0F172A" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.3"/>
+    <g transform="translate(188, 16)">
+      <polygon points="22,0 44,12 22,24 0,12" fill="url(#isoTopEmerald)" stroke="#A7F3D0" stroke-width="0.9"/>
+      <polygon points="0,12 22,24 22,46 0,34" fill="#065F46" stroke="#34D399" stroke-opacity="0.5" stroke-width="0.9"/>
+      <polygon points="22,24 44,12 44,34 22,46" fill="#064E3B" stroke="#34D399" stroke-opacity="0.5" stroke-width="0.9"/>
+    </g>
+    <text x="18" y="30" fill="#34D399" font-family="monospace" font-size="10.5" font-weight="700">LAYER 03</text>
+    <text x="18" y="54" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="800">Data &amp; Realtime</text>
+    <text x="18" y="86" fill="#CBD5E1" font-family="monospace" font-size="11.5">MongoDB · Mongoose</text>
+    <text x="18" y="106" fill="#CBD5E1" font-family="monospace" font-size="11.5">MySQL · SQL Schemas</text>
+    <text x="18" y="126" fill="#94A3B8" font-family="monospace" font-size="11.5">Socket.io · Geospatial</text>
+    <circle class="blink" cx="236" cy="138" r="3.5" fill="#34D399"/>
+  </g>
+
+  <!-- Node 4: Cloud & DevOps -->
+  <g transform="translate(906, 62)">
+    <rect x="5" y="6" width="256" height="156" rx="14" fill="#020617" fill-opacity="0.85"/>
+    <rect x="0" y="0" width="256" height="156" rx="14" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1.3"/>
+    <g transform="translate(188, 16)">
+      <polygon points="22,0 44,12 22,24 0,12" fill="url(#isoTopAmber)" stroke="#FDE68A" stroke-width="0.9"/>
+      <polygon points="0,12 22,24 22,46 0,34" fill="#92400E" stroke="#FBBF24" stroke-opacity="0.5" stroke-width="0.9"/>
+      <polygon points="22,24 44,12 44,34 22,46" fill="#78350F" stroke="#FBBF24" stroke-opacity="0.5" stroke-width="0.9"/>
+    </g>
+    <text x="18" y="30" fill="#FBBF24" font-family="monospace" font-size="10.5" font-weight="700">LAYER 04</text>
+    <text x="18" y="54" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="800">Cloud &amp; DevOps</text>
+    <text x="18" y="86" fill="#CBD5E1" font-family="monospace" font-size="11.5">AWS EC2 · Docker Compose</text>
+    <text x="18" y="106" fill="#CBD5E1" font-family="monospace" font-size="11.5">Terraform · Ansible</text>
+    <text x="18" y="126" fill="#94A3B8" font-family="monospace" font-size="11.5">Nginx · CI/CD · Nagios</text>
+    <circle class="blink" cx="236" cy="138" r="3.5" fill="#FBBF24"/>
+  </g>
+</svg>

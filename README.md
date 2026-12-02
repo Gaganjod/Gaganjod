@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Gagan — Full-Stack Engineer & Cloud/DevOps Architect" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Gagan — Full-Stack Engineer, 3D Web & Cloud/DevOps Architect" width="100%" />
 
   <br />
   <br />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Full-Stack+Web+Apps+with+Next.js+15+%26+TypeScript;Automating+Cloud+Infra+with+Docker%2C+AWS+%26+Terraform;Solving+200%2B+DSA+Problems+%7C+5%E2%98%85+C%2B%2B+on+HackerRank" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+Full-Stack+Web+Apps+with+Next.js+15%2C+Three.js+%26+TypeScript;Automating+Cloud+Infra+with+Docker%2C+AWS+%26+Terraform;Solving+200%2B+DSA+Problems+%7C+5%E2%98%85+C%2B%2B+on+HackerRank" alt="Typing SVG" />
   </a>
 
   <br />
@@ -30,11 +30,17 @@
 
 ## `01` · About Me
 
-I’m **Gagan**, a Computer Science & Engineering undergraduate at **Lovely Professional University** (B.Tech CSE, Aug 2023 – Present) who bridges **clean UI/UX craft**, **scalable full-stack engineering**, and **automated DevOps infrastructure**.
+I’m **Gagan**, a Computer Science & Engineering undergraduate at **Lovely Professional University** (B.Tech CSE, Aug 2023 – Present) combining **interactive 3D & UI/UX craft**, **scalable full-stack engineering**, and **automated DevOps infrastructure**.
 
-- **Web & Product Engineering** — Crafting responsive, interactive interfaces with `React.js`, `Next.js 15`, `Tailwind CSS`, and `Three.js` backed by `Node.js`, `Express.js`, `MongoDB`, and `MySQL`.
+- **3D & Product Engineering** — Crafting responsive, interactive interfaces with `React.js`, `Next.js 15`, `Tailwind CSS`, and `Three.js` backed by `Node.js`, `Express.js`, `MongoDB`, and `MySQL`.
 - **Cloud & Infrastructure** — Containerizing and shipping production workloads with `Docker`, `AWS EC2`, `Nginx`, `Terraform`, `Ansible`, `GitHub Actions`, and `Nagios`.
 - **Systems & Problem Solving** — Strong algorithmic foundation in `C++` (`5★ HackerRank`) with `200+` DSA problems solved across LeetCode and HackerRank.
+
+<br />
+
+<div align="center">
+  <img src="./assets/architecture-3d.svg" alt="3D System Architecture — Client to Cloud" width="100%" />
+</div>
 
 ---
 
@@ -131,10 +137,10 @@ I’m **Gagan**, a Computer Science & Engineering undergraduate at **Lovely Prof
 ## `06` · GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Gaganjod&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090D16&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" alt="Gagan's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gaganjod&layout=compact&theme=tokyonight&hide_border=true&bg_color=090D16&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Gaganjod&show_icons=true&theme=tokyonight&hide_border=true&bg_color=060913&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" alt="Gagan's GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gaganjod&layout=compact&theme=tokyonight&hide_border=true&bg_color=060913&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=Gaganjod&theme=tokyonight&hide_border=true&background=090D16&stroke=1E293B&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Gaganjod&theme=tokyonight&hide_border=true&background=060913&stroke=1E293B&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
 
 <br />

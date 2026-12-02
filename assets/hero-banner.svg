@@ -1,107 +1,211 @@
-<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="400" viewBox="0 0 1200 400" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090D16"/>
-      <stop offset="55%" stop-color="#0D1322"/>
-      <stop offset="100%" stop-color="#090D16"/>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#050811"/>
     </linearGradient>
-    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 100) rotate(25) scale(360 220)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+
+    <radialGradient id="orbCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 120) rotate(20) scale(420 260)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 260) rotate(-20) scale(380 220)">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+
+    <radialGradient id="orbIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 220) rotate(-18) scale(380 260)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.26"/>
       <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="nameGrad" x1="72" y1="120" x2="540" y2="210" gradientUnits="userSpaceOnUse">
+
+    <radialGradient id="orbEmerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(620 380) scale(340 160)">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameFace" x1="64" y1="95" x2="430" y2="175" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="55%" stop-color="#E2E8F0"/>
+      <stop offset="55%" stop-color="#E0F2FE"/>
       <stop offset="100%" stop-color="#38BDF8"/>
     </linearGradient>
-    <linearGradient id="accentLine" x1="72" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
+
+    <linearGradient id="accentBeam" x1="64" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
       <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14"/>
-    </pattern>
-    <clipPath id="cardClip">
-      <rect x="2" y="2" width="1196" height="356" rx="20"/>
+
+    <linearGradient id="cardGlass" x1="0" y1="0" x2="364" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <linearGradient id="cardRim" x1="0" y1="0" x2="364" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#312E81" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <clipPath id="heroClip">
+      <rect x="2" y="2" width="1196" height="396" rx="22"/>
     </clipPath>
   </defs>
 
   <style>
-    .pulse { animation: pulseAnim 2.4s ease-in-out infinite; transform-origin: 902px 54px; }
-    .float1 { animation: floatAnim 6s ease-in-out infinite; }
+    .pulseDot { animation: pulseAnim 2.4s ease-in-out infinite; transform-origin: 902px 50px; }
+    .floatInner { animation: floatY 5.5s ease-in-out infinite; }
+    .floatCube { animation: floatCubeY 4.8s ease-in-out infinite; }
     @keyframes pulseAnim {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(1.25); }
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
     }
-    @keyframes floatAnim {
+    @keyframes floatY {
       0%, 100% { transform: translateY(0px); }
       50% { transform: translateY(-6px); }
     }
+    @keyframes floatCubeY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
   </style>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Base -->
-    <rect x="2" y="2" width="1196" height="356" rx="20" fill="url(#bgGrad)"/>
-    <rect x="2" y="2" width="1196" height="356" rx="20" fill="url(#dotGrid)"/>
-    <rect x="2" y="2" width="1196" height="356" rx="20" fill="url(#glowLeft)"/>
-    <rect x="2" y="2" width="1196" height="356" rx="20" fill="url(#glowRight)"/>
+  <g clip-path="url(#heroClip)">
+    <!-- Canvas & Atmospheric Glows -->
+    <rect x="2" y="2" width="1196" height="396" rx="22" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="1196" height="396" rx="22" fill="url(#orbCyan)"/>
+    <rect x="2" y="2" width="1196" height="396" rx="22" fill="url(#orbIndigo)"/>
+    <rect x="2" y="2" width="1196" height="396" rx="22" fill="url(#orbEmerald)"/>
 
-    <!-- Top Terminal Pill -->
-    <rect x="72" y="38" width="252" height="32" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
-    <circle cx="92" cy="54" r="4.5" fill="#F87171"/>
-    <circle cx="107" cy="54" r="4.5" fill="#FBBF24"/>
-    <circle cx="122" cy="54" r="4.5" fill="#34D399"/>
-    <text x="140" y="58" fill="#94A3B8" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">gagan@dev ~/Gagan2.0</text>
-
-    <!-- Status Pill -->
-    <rect x="880" y="38" width="248" height="32" rx="16" fill="#064E3B" fill-opacity="0.35" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2"/>
-    <circle class="pulse" cx="902" cy="54" r="4.5" fill="#34D399"/>
-    <text x="918" y="58" fill="#A7F3D0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8">OPEN TO SWE &amp; FULL-STACK ROLES</text>
-
-    <!-- Hero Title -->
-    <text x="72" y="156" fill="url(#nameGrad)" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.5">GAGAN</text>
-    <rect x="72" y="176" width="460" height="3" rx="1.5" fill="url(#accentLine)"/>
-
-    <!-- Subtitle -->
-    <text x="72" y="214" fill="#CBD5E1" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="21" font-weight="600" letter-spacing="0.2">Full-Stack Engineer  ·  Cloud &amp; DevOps  ·  C++ &amp; Systems</text>
-    <text x="72" y="246" fill="#94A3B8" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="400">Architecting resilient Next.js platforms, geospatial APIs, and automated AWS/Docker pipelines.</text>
-
-    <!-- Metric Pills -->
-    <g transform="translate(72, 276)">
-      <rect x="0" y="0" width="186" height="44" rx="10" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B" stroke-width="1.2"/>
-      <text x="16" y="19" fill="#38BDF8" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">DSA &amp; ALGORITHMS</text>
-      <text x="16" y="35" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">200+ Problems Solved</text>
-
-      <rect x="202" y="0" width="176" height="44" rx="10" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B" stroke-width="1.2"/>
-      <text x="218" y="19" fill="#34D399" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">HACKERRANK</text>
-      <text x="218" y="35" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">5★ C++ Programmer</text>
-
-      <rect x="394" y="0" width="224" height="44" rx="10" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B" stroke-width="1.2"/>
-      <text x="410" y="19" fill="#818CF8" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">PRODUCTION STACK</text>
-      <text x="410" y="35" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">Next.js 15 · AWS · Docker</text>
+    <!-- 3D Perspective Floor Grid -->
+    <g stroke="#38BDF8" stroke-opacity="0.11" stroke-width="1">
+      <!-- Horizon & horizontal receding lines -->
+      <line x1="2" y1="265" x2="1198" y2="265" stroke-opacity="0.16"/>
+      <line x1="2" y1="286" x2="1198" y2="286"/>
+      <line x1="2" y1="312" x2="1198" y2="312"/>
+      <line x1="2" y1="344" x2="1198" y2="344"/>
+      <line x1="2" y1="382" x2="1198" y2="382"/>
+      <!-- Perspective rays from vanishing point (600, 140) -->
+      <line x1="360" y1="265" x2="10" y2="400"/>
+      <line x1="420" y1="265" x2="160" y2="400"/>
+      <line x1="480" y1="265" x2="310" y2="400"/>
+      <line x1="540" y1="265" x2="455" y2="400"/>
+      <line x1="600" y1="265" x2="600" y2="400"/>
+      <line x1="660" y1="265" x2="745" y2="400"/>
+      <line x1="720" y1="265" x2="890" y2="400"/>
+      <line x1="780" y1="265" x2="1040" y2="400"/>
+      <line x1="840" y1="265" x2="1190" y2="400"/>
     </g>
 
-    <!-- Right Decorative Code Card -->
-    <g class="float1" transform="translate(790, 102)">
-      <rect x="0" y="0" width="338" height="218" rx="14" fill="#0B1120" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.4"/>
-      <rect x="0" y="0" width="338" height="32" rx="14" fill="#111827"/>
-      <rect x="0" y="18" width="338" height="14" fill="#111827"/>
-      <text x="16" y="21" fill="#64748B" font-family="monospace" font-size="11.5" font-weight="600">engineer.config.ts</text>
-      <text x="18" y="58" fill="#818CF8" font-family="monospace" font-size="12.5">export const <tspan fill="#38BDF8">gagan</tspan> = {</text>
-      <text x="32" y="82" fill="#94A3B8" font-family="monospace" font-size="12">role: <tspan fill="#34D399">"Full-Stack &amp; DevOps"</tspan>,</text>
-      <text x="32" y="104" fill="#94A3B8" font-family="monospace" font-size="12">core: [<tspan fill="#FBBF24">"C++"</tspan>, <tspan fill="#FBBF24">"TS"</tspan>, <tspan fill="#FBBF24">"Next.js"</tspan>],</text>
-      <text x="32" y="126" fill="#94A3B8" font-family="monospace" font-size="12">infra: [<tspan fill="#38BDF8">"AWS"</tspan>, <tspan fill="#38BDF8">"Docker"</tspan>, <tspan fill="#38BDF8">"TF"</tspan>],</text>
-      <text x="32" y="148" fill="#94A3B8" font-family="monospace" font-size="12">degree: <tspan fill="#E2E8F0">"B.Tech CSE @ LPU"</tspan>,</text>
-      <text x="32" y="170" fill="#94A3B8" font-family="monospace" font-size="12">focus: <tspan fill="#F472B6">"Scalable Systems"</tspan></text>
-      <text x="18" y="194" fill="#818CF8" font-family="monospace" font-size="12.5">};</text>
+    <!-- Decorative 3D Isometric Cube (Top-Right Ambient Layer, behind card) -->
+    <g transform="translate(1070, 76)">
+      <g class="floatCube">
+        <!-- Top face -->
+        <polygon points="44,0 88,24 44,48 0,24" fill="url(#cubeTop)" stroke="#7DD3FC" stroke-opacity="0.7" stroke-width="1"/>
+        <!-- Left face -->
+        <polygon points="0,24 44,48 44,96 0,72" fill="url(#cubeLeft)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+        <!-- Right face -->
+        <polygon points="44,48 88,24 88,72 44,96" fill="url(#cubeRight)" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1"/>
+      </g>
+    </g>
+
+    <!-- Secondary Mini 3D Isometric Cube (Mid-Center Accent) -->
+    <g transform="translate(682, 82)">
+      <g class="floatCube">
+        <polygon points="24,0 48,13 24,26 0,13" fill="url(#cubeTop)" stroke="#7DD3FC" stroke-opacity="0.65" stroke-width="1"/>
+        <polygon points="0,13 24,26 24,52 0,39" fill="url(#cubeLeft)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+        <polygon points="24,26 48,13 48,39 24,52" fill="url(#cubeRight)" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1"/>
+      </g>
+    </g>
+
+    <!-- Top Terminal Pill -->
+    <rect x="64" y="34" width="256" height="32" rx="16" fill="#0F172A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="84" cy="50" r="4.5" fill="#F87171"/>
+    <circle cx="99" cy="50" r="4.5" fill="#FBBF24"/>
+    <circle cx="114" cy="50" r="4.5" fill="#34D399"/>
+    <text x="132" y="54" fill="#CBD5E1" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">gagan@dev ~/Gaganjod</text>
+
+    <!-- Top-Right Status Pill -->
+    <rect x="880" y="34" width="256" height="32" rx="16" fill="#064E3B" fill-opacity="0.42" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.2"/>
+    <circle class="pulseDot" cx="902" cy="50" r="4.5" fill="#34D399"/>
+    <text x="918" y="54" fill="#A7F3D0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.7">OPEN TO SWE &amp; FULL-STACK ROLES</text>
+
+    <!-- 3D Extruded Hero Typography: GAGAN -->
+    <text x="72" y="168" fill="#020617" fill-opacity="0.9" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="74" font-weight="900" letter-spacing="-1.5">GAGAN</text>
+    <text x="70" y="165" fill="#1E1B4B" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="74" font-weight="900" letter-spacing="-1.5">GAGAN</text>
+    <text x="68" y="162" fill="#0C4A6E" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="74" font-weight="900" letter-spacing="-1.5">GAGAN</text>
+    <text x="66" y="159" fill="#38BDF8" fill-opacity="0.45" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="74" font-weight="900" letter-spacing="-1.5">GAGAN</text>
+    <text x="64" y="156" fill="url(#nameFace)" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="74" font-weight="900" letter-spacing="-1.5">GAGAN</text>
+
+    <!-- Glowing 3D Accent Beam -->
+    <rect x="64" y="176" width="470" height="3.5" rx="1.75" fill="url(#accentBeam)"/>
+
+    <!-- Subtitle -->
+    <text x="64" y="216" fill="#E2E8F0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="21.5" font-weight="700" letter-spacing="0.2">Full-Stack Engineer  ·  3D Web &amp; Cloud  ·  C++ &amp; DSA</text>
+    <text x="64" y="246" fill="#94A3B8" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="400">Crafting immersive Next.js / Three.js interfaces &amp; automated AWS/Docker systems.</text>
+
+    <!-- 3D Glass Metric Cards -->
+    <g transform="translate(64, 290)">
+      <!-- Card 1 -->
+      <rect x="3" y="4" width="186" height="52" rx="12" fill="#020617" fill-opacity="0.75"/>
+      <rect x="0" y="0" width="186" height="52" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+      <text x="16" y="21" fill="#38BDF8" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">DSA &amp; ALGORITHMS</text>
+      <text x="16" y="39" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700">200+ Problems Solved</text>
+
+      <!-- Card 2 -->
+      <rect x="205" y="4" width="176" height="52" rx="12" fill="#020617" fill-opacity="0.75"/>
+      <rect x="202" y="0" width="176" height="52" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.2"/>
+      <text x="218" y="21" fill="#34D399" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">HACKERRANK</text>
+      <text x="218" y="39" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700">5★ C++ Programmer</text>
+
+      <!-- Card 3 -->
+      <rect x="397" y="4" width="234" height="52" rx="12" fill="#020617" fill-opacity="0.75"/>
+      <rect x="394" y="0" width="234" height="52" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.2"/>
+      <text x="410" y="21" fill="#818CF8" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">CORE ARCHITECTURE</text>
+      <text x="410" y="39" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700">Next.js · Three.js · AWS</text>
+    </g>
+
+    <!-- Right-Column 3D Floating Glass Code Card (Nested <g> prevents transform override!) -->
+    <g transform="translate(744, 114)">
+      <g class="floatInner">
+        <!-- 3D Depth Shadow & Backplate -->
+        <rect x="10" y="12" width="368" height="232" rx="16" fill="#020617" fill-opacity="0.8"/>
+        <rect x="5" y="6" width="368" height="232" rx="16" fill="#1E1B4B" fill-opacity="0.45" stroke="#818CF8" stroke-opacity="0.25"/>
+
+        <!-- Main Glass Card -->
+        <rect x="0" y="0" width="368" height="232" rx="16" fill="url(#cardGlass)" stroke="url(#cardRim)" stroke-width="1.5"/>
+
+        <!-- Window Header Bar -->
+        <rect x="1" y="1" width="366" height="34" rx="15" fill="#111827"/>
+        <rect x="1" y="20" width="366" height="15" fill="#111827"/>
+        <circle cx="20" cy="18" r="4" fill="#F87171"/>
+        <circle cx="34" cy="18" r="4" fill="#FBBF24"/>
+        <circle cx="48" cy="18" r="4" fill="#34D399"/>
+        <text x="68" y="22" fill="#94A3B8" font-family="monospace" font-size="11.5" font-weight="600">engineer.config.ts</text>
+
+        <!-- Code Content -->
+        <text x="20" y="62" fill="#818CF8" font-family="monospace" font-size="12.5">export const <tspan fill="#38BDF8" font-weight="700">gagan</tspan> = {</text>
+        <text x="34" y="86" fill="#94A3B8" font-family="monospace" font-size="12">role: <tspan fill="#34D399">"Full-Stack &amp; DevOps"</tspan>,</text>
+        <text x="34" y="109" fill="#94A3B8" font-family="monospace" font-size="12">ui3d: [<tspan fill="#FBBF24">"Next.js 15"</tspan>, <tspan fill="#FBBF24">"Three.js"</tspan>],</text>
+        <text x="34" y="132" fill="#94A3B8" font-family="monospace" font-size="12">core: [<tspan fill="#38BDF8">"C++"</tspan>, <tspan fill="#38BDF8">"TS"</tspan>, <tspan fill="#38BDF8">"Node.js"</tspan>],</text>
+        <text x="34" y="155" fill="#94A3B8" font-family="monospace" font-size="12">infra: [<tspan fill="#C084FC">"AWS"</tspan>, <tspan fill="#C084FC">"Docker"</tspan>, <tspan fill="#C084FC">"TF"</tspan>],</text>
+        <text x="34" y="178" fill="#94A3B8" font-family="monospace" font-size="12">degree: <tspan fill="#E2E8F0">"B.Tech CSE @ LPU"</tspan>,</text>
+        <text x="34" y="201" fill="#94A3B8" font-family="monospace" font-size="12">craft: <tspan fill="#F472B6">"Top 1% Design + Scale"</tspan></text>
+        <text x="20" y="222" fill="#818CF8" font-family="monospace" font-size="12.5">};</text>
+      </g>
     </g>
   </g>
 
-  <!-- Outer Border -->
-  <rect x="2" y="2" width="1196" height="356" rx="20" stroke="#1E293B" stroke-width="2"/>
+  <!-- Outer Crisp Border -->
+  <rect x="2" y="2" width="1196" height="396" rx="22" stroke="#1E293B" stroke-width="2"/>
 </svg>
